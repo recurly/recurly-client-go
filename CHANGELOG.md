@@ -1,5 +1,16 @@
 # Changelog
 
+## [v6.7.0](https://github.com/recurly/recurly-client-go/tree/v6.7.0) (2026-12-09)
+
+[Full Changelog](https://github.com/recurly/recurly-client-go/compare/v6.6.0...v6.7.0)
+
+
+**Merged Pull Requests**
+
+- Generated Latest Changes for v2021-02-25 [#279](https://github.com/recurly/recurly-client-go/pull/279) ([recurly-integrations](https://github.com/recurly-integrations))
+
+
+
 ## [v6.6.0](https://github.com/recurly/recurly-client-go/tree/v6.6.0) (2026-10-30)
 
 [Full Changelog](https://github.com/recurly/recurly-client-go/compare/v6.5.0...v6.6.0)
