@@ -83,6 +83,12 @@ type Coupon struct {
 	// property and one of the following properties: `percent`, `fixed`, `trial`.
 	Discount CouponDiscount `json:"discount,omitempty"`
 
+	// How the discount applies over the life of a redemption.
+	DiscountApplicationMode string `json:"discount_application_mode,omitempty"`
+
+	// Number of discount periods for draw-down application mode with a time-limited duration. Required when discount_application_mode is draw_down and the duration is temporal. Minimum 1, maximum 9999.
+	DiscountPeriods int `json:"discount_periods,omitempty"`
+
 	// Whether the coupon is "single_code" or "bulk". Bulk coupons will require a `unique_code_template` and will generate unique codes through the `/generate` endpoint.
 	CouponType string `json:"coupon_type,omitempty"`
 
