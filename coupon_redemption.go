@@ -49,6 +49,12 @@ type CouponRedemption struct {
 
 	// The date and time the redemption was removed from the account (un-redeemed).
 	RemovedAt *time.Time `json:"removed_at,omitempty"`
+
+	// The remaining discount budget of a draw_down application mode coupon, formatted with the currency. Null when the coupon does not use the draw_down application mode or its budget resets each billing period.
+	RemainingDiscount float64 `json:"remaining_discount,omitempty"`
+
+	// The end of the current discount period for a draw_down application mode coupon with a time-limited duration. Null when the coupon does not use the draw_down application mode with a time-limited duration.
+	DiscountPeriodEndsAt *time.Time `json:"discount_period_ends_at,omitempty"`
 }
 
 // GetResponse returns the ResponseMetadata that generated this resource

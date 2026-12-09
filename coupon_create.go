@@ -50,6 +50,12 @@ type CouponCreate struct {
 	// Fixed discount currencies by currency. Required if the coupon type is `fixed`. This parameter should contain the coupon discount values
 	Currencies *[]CouponPricing `json:"currencies,omitempty"`
 
+	// How the discount applies over the life of a redemption. Immutable after creation.
+	DiscountApplicationMode *string `json:"discount_application_mode,omitempty"`
+
+	// Number of discount periods for draw-down application mode with a time-limited duration. Required when discount_application_mode is draw_down and the duration is temporal. Minimum 1, maximum 9999. Immutable after creation.
+	DiscountPeriods *int `json:"discount_periods,omitempty"`
+
 	// The coupon is valid for one-time, non-plan charges if true.
 	AppliesToNonPlanCharges *bool `json:"applies_to_non_plan_charges,omitempty"`
 
